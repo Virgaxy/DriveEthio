@@ -1,0 +1,6 @@
+{
+  "name": "DriveEthio",
+  "description": "Ethiopian Driving License Interactive Learning & Examination Portal",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

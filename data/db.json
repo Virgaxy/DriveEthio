@@ -1,0 +1,489 @@
+{
+  "adminPassword": "driveethio2026",
+  "users": [
+    {
+      "id": "usr-001",
+      "fullName": "Abebe Bikila",
+      "phoneNumber": "0911234567",
+      "registeredDate": "2026-08-16T12:27:08.911Z"
+    },
+    {
+      "id": "usr-1786884944112-363",
+      "fullName": "kidus",
+      "phoneNumber": "0968174242",
+      "registeredDate": "2026-08-16T12:55:44.112Z"
+    },
+    {
+      "id": "usr-1786886368607-310",
+      "fullName": "ghjk",
+      "phoneNumber": "9864512",
+      "registeredDate": "2026-08-16T13:19:28.607Z"
+    },
+    {
+      "id": "usr-1786886637312-22",
+      "fullName": "sdfg",
+      "phoneNumber": "2552455",
+      "registeredDate": "2026-08-16T13:23:57.312Z"
+    },
+    {
+      "id": "usr-1786887436939-681",
+      "fullName": "asdfghj",
+      "phoneNumber": "025852",
+      "registeredDate": "2026-08-16T13:37:16.939Z"
+    },
+    {
+      "id": "usr-1786887676515-627",
+      "fullName": "abebe",
+      "phoneNumber": "0978451212",
+      "registeredDate": "2026-08-16T13:41:16.515Z"
+    },
+    {
+      "id": "usr-1787122895872-719",
+      "fullName": "abebe",
+      "phoneNumber": "0911223344",
+      "registeredDate": "2026-08-19T07:01:35.872Z"
+    },
+    {
+      "id": "usr-1787123493221-896",
+      "fullName": "asdfghj",
+      "phoneNumber": "0321231223",
+      "registeredDate": "2026-08-19T07:11:33.221Z"
+    },
+    {
+      "id": "usr-1787123663197-689",
+      "fullName": "asdfghj",
+      "phoneNumber": "864531",
+      "registeredDate": "2026-08-19T07:14:23.197Z"
+    }
+  ],
+  "examResults": [
+    {
+      "id": "res-1786885035698-28",
+      "userId": "usr-1786884944112-363",
+      "fullName": "kidus",
+      "phoneNumber": "0968174242",
+      "examCategory": "mechanics",
+      "score": 1,
+      "totalQuestions": 50,
+      "percentage": 2,
+      "status": "FAIL",
+      "timeElapsedSeconds": 90,
+      "submissionDate": "2026-08-16T12:57:15.698Z",
+      "userAnswers": {
+        "mech-001-var-33": 1,
+        "mech-006-var-22": 1
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "mech-001",
+      "category": "mechanics",
+      "questionAm": "የተሽከርካሪዎ የሞተር ሙቀት መለኪያ (Temperature Gauge) ድንገት ወደ ቀይ ዞን (Hot) ካቀና ምን ማድረግ አለብዎት?",
+      "questionEn": "If your vehicle temperature gauge suddenly spikes into the red zone, what should you do immediately?",
+      "optionsAm": [
+        "ፍጥነት በመጨመር አየር ሞተሩን እንዲቀዘቅዝ ማድረግ",
+        "ተሽከርካሪውን ወዲያውኑ ከአስፋልቱ ውጪ ደህነኛ ቦታ አቁሞ ሞተሩን ማጥፋት",
+        "የራዲያተር ክዳንን ወዲያውኑ በመክፈት ቀዝቃዛ ውሃ መጨመር",
+        "በዝቅተኛ ማርሽ መጓዝ መቀጠል"
+      ],
+      "optionsEn": [
+        "Increase speed to air-cool the engine",
+        "Pull over safely off the road and turn off the engine immediately",
+        "Open the radiator cap right away and add cold water",
+        "Continue driving in a lower gear"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "ሞተር ሲሞቅ ወዲያውኑ ደህንነቱ በተጠበቀ ቦታ ማቆም እና ማጥፋት ይገባል። የሞቀ ራዲያተር ክዳን ወዲያውኑ መክፈት በከፍተኛ ግፊት የሚወጣ የፈላ ውሃ ስለሚያቃጥል አደገኛ ነው!",
+      "explanationEn": "Never open a hot radiator cap immediately due to risk of severe steam burns. Safely stop and turn off engine."
+    },
+    {
+      "id": "mech-002",
+      "category": "mechanics",
+      "questionAm": "በመንዳት ላይ ሳሉ የፍሬን ፔዳል (Brake Pedal) ወደ ታች ሙሉ በሙሉ ቢሰጥም እና ፍሬን ባይዝ (Brake Failure) የመጀመሪያው እርምጃ ምንድነው?",
+      "questionEn": "If the brake pedal goes all the way to the floor without stopping the car, what is your first response?",
+      "optionsAm": [
+        "የእጅ ፍሬን (Handbrake) በከፍተኛ ኃይል ወዲያውኑ ሳቦ ማድረግ",
+        "የፍሬን ፔዳሉን በፍጥነት እየደጋገሙ በመጫን (Pump) የአየር/ዘይት ግፊት ለመፍጠር መሞከር እና ማርሽ ወደ ዝቅተኛ መቀየር",
+        "ሞተሩን በማጥፋት መሪውን መቆለፍ",
+        "መኪናውን ወደ መንገድ ዳር ድንጋይ ማጋጨት"
+      ],
+      "optionsEn": [
+        "Pull the handbrake abruptly with full force",
+        "Pump the brake pedal rapidly to rebuild hydraulic pressure and downshift to lower gears",
+        "Turn off the ignition key to lock steering",
+        "Steer into a roadside barrier"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "የፍሬን ፔዳሉን ደጋግሞ መጫን (Pumping) የቀረውን የግፊት ኃይል ሊመልስ ይችላል፤ ከዚያም የሞተር ፍሬን (Engine Braking) ለመጠቀም ማርሽ ወደ ዝቅተኛ (1ኛ/2ኛ) መቀየር ያዝጋታል።",
+      "explanationEn": "Pumping the brake pedal can restore hydraulic pressure. Downshifting uses engine compression to slow down safely."
+    },
+    {
+      "id": "mech-003",
+      "category": "mechanics",
+      "questionAm": "በተሽከርካሪ ሞተር ውስጥ የሞተር ዘይት (Engine Oil) ዋነኛ ጥቅም ምንድነው?",
+      "questionEn": "What is the primary function of engine oil in an internal combustion engine?",
+      "optionsAm": [
+        "የነዳጅ አጠቃቀምን መቀነስ ብቻ",
+        "በተንቀሳቃሽ የሞተር ክፍሎች መካከል የሚፈጠር ግጭትን መቀነስ፣ ማቀዝቀዝ እና ማጽዳት",
+        "የባትሪ ኃይል እንዲጨምር ማድረግ",
+        "የጭስ ማውጫ ድምጽን መቀነስ"
+      ],
+      "optionsEn": [
+        "Only to decrease fuel consumption",
+        "Reduce friction between moving metal components, cool, and clean internal parts",
+        "Increase electrical battery power",
+        "Muffle exhaust noise"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "የሞተር ዘይት የብረት ለብረት ግጭትን ይከላከላል፣ የሞተር ሙቀትን ይወስዳል እንዲሁም የብረት ቅንጣቶችን በማጠብ ሞተሩ እንዳይበላሽ ያደርጋል።",
+      "explanationEn": "Engine oil lubricates moving internal parts, reduces friction heat, and prevents premature metal wear."
+    },
+    {
+      "id": "mech-004",
+      "category": "mechanics",
+      "questionAm": "በተሽከርካሪዎ ሰረዝ (Dashboard) ላይ የባትሪ ምስል ያለው መብራት (Battery/Charging Light) ቢበራ ትርጉሙ ምንድነው?",
+      "questionEn": "What does a illuminated battery warning light on your dashboard signify?",
+      "optionsAm": [
+        "ባትሪው ሙሉ በሙሉ ተሞልቷል",
+        "አልተርኔተሩ (Alternator) ወይም የባትሪ መሙያ ስርዓቱ በትክክል ኤሌክትሪክ አያመነጨውም",
+        "የመኪናው መብራቶች በሙሉ ተበላሽተዋል",
+        "የነዳጅ መጠን አልቋል"
+      ],
+      "optionsEn": [
+        "The battery is fully charged",
+        "The alternator or electrical charging system is failing to charge the battery",
+        "All exterior lights are faulty",
+        "Fuel reserve is empty"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "የባትሪ ምልክት መብራት ሲበራ አልተርኔተሩ (Alternator) ኤሌክትሪክ ማመንጨት ማቆሙን ወይም የአልተርኔተር ቀበቶ መበጠሱን ያሳያል።",
+      "explanationEn": "A charging warning light indicates the alternator is not outputting voltage to maintain the battery."
+    },
+    {
+      "id": "mech-005",
+      "category": "mechanics",
+      "questionAm": "የፍሪሲዮን ፔዳል (Clutch Pedal) ረግጠው ማርሽ ሲቀይሩ የጭጫ ወይም የግጭት ድምጽ (Grinding Noise) ከተሰማ ምክንያቱ ምን ሊሆን ይችላል?",
+      "questionEn": "If you hear a grinding noise when depressing the clutch pedal to change gears, what is the likely cause?",
+      "optionsAm": [
+        "የፍሪሲዮን ዲስክ መበላት ወይም የፍሪሲዮን ገመድ/ሃይድሮሊክ አለመስተካከል (Clutch not releasing fully)",
+        "የራዲያተር ውሃ ማነስ",
+        "የጎማ አየር ግፊት መዝቀጥ",
+        "የጭስ ማውጫ መብሳት"
+      ],
+      "optionsEn": [
+        "Worn clutch disc or clutch pressure plate/cable not disengaging completely",
+        "Low radiator coolant level",
+        "Low tire pressure",
+        "Exhaust manifold leak"
+      ],
+      "correctAnswerIndex": 0,
+      "explanationAm": "ፍሪሲዮኑ ሙሉ በሙሉ ሳይለይ ሲቀር የማርሽ ጥርሶች እርስ በእርስ ስለሚጋጩ የጭጫ ድምጽ ይፈጥራል።",
+      "explanationEn": "Incomplete clutch disengagement leaves torque on gearbox shafts, causing gear teeth to grind."
+    },
+    {
+      "id": "mech-006",
+      "category": "mechanics",
+      "questionAm": "በከባድ የጭነት መኪኖች ላይ የሚገኘው የዲዜል ሞተር ከአውቶሞቢል ፔትሮል (ቤንዚን) ሞተር የሚለየው በምንድነው?",
+      "questionEn": "How does a diesel engine fundamentally differ from a petrol (gasoline) engine?",
+      "optionsAm": [
+        "ዲዜል ሞተር ካንዴላ (Spark Plug) አይጠቀምም፤ ነዳጁ የሚቃጠለው በአየር መጭመቅ ሙቀት (Compression Ignition) ነው",
+        "ዲዜል ሞተር ፒስተን የለውም",
+        "ፔትሮል ሞተር የሞተር ዘይት አያስፈልገውም",
+        "ዲዜል ሞተር በኤሌክትሪክ ብቻ ነው የሚሰራው"
+      ],
+      "optionsEn": [
+        "Diesel engine has no spark plugs; ignition relies solely on high air compression heat",
+        "Diesel engines do not contain pistons",
+        "Petrol engines do not require motor oil",
+        "Diesel engines run purely on electricity"
+      ],
+      "correctAnswerIndex": 0,
+      "explanationAm": "የዲዜል ሞተር አየርን በከፍተኛ ሁኔታ በመጭመቅ በተፈጠረው ከፍተኛ ሙቀት ነዳጁን ያቃጥላል፤ ካንዴላ (Spark Plug) አያስፈልገውም።",
+      "explanationEn": "Diesel engines operate on compression ignition where air is compressed to auto-ignition temperatures."
+    },
+    {
+      "id": "sign-001",
+      "category": "signs",
+      "signType": "regulatory",
+      "questionAm": "የቀይ ሶስት ማዕዘን ጫፉ ወደ ታች ያቀና (Inverted Red Triangle) የመንገድ ምልክት ትርጉም ምንድነው?",
+      "questionEn": "What does an inverted red triangle traffic sign indicate?",
+      "optionsAm": [
+        "መንገድ ዝግ ነው",
+        "ቅድሚያ የመስጠት ግዴታ (Yield / Give Way) - ሌሎችን አሳልፎ መሄድ",
+        "ፍጥነት መጨመር ይፈቀዳል",
+        "የአንድ አቅጣጫ መንገድ ብቻ"
+      ],
+      "optionsEn": [
+        "Road closed ahead",
+        "Yield / Give Way - Give priority to other traffic",
+        "Speed limit ends",
+        "One-way street only"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "ጫፉ ወደ ታች ያቀና ሶስት ማዕዘን \"ቅድሚያ ስጥ\" (Yield) የሚል ሲሆን በመስቀለኛ መንገድ ላይ ለሚመጡ ሌሎች ተሽከርካሪዎች ቅድሚያ መስጠትን ያዝዛል።",
+      "explanationEn": "Yield sign requires drivers to slow down and give right-of-way to vehicles on the intersecting roadway."
+    },
+    {
+      "id": "sign-002",
+      "category": "signs",
+      "signType": "road_marking",
+      "questionAm": "በአስፋልት መንገድ መካከል የተሳለው ያልተቆራረጠ ድርብ ነጭ መስመር (Double Solid White Lines) ምን ያመለክታል?",
+      "questionEn": "What do double solid white lines painted along the center of a paved road indicate?",
+      "optionsAm": [
+        "መቅደም (Overtaking) እና መስመር መቀየር በሁለቱም አቅጣጫ በጽኑ የተከለከለ ነው",
+        "የፈለጉበት ቦታ መቆም ይቻላል",
+        "ፍጥነትን እስከ 100 ኪ.ሜ/ሰዓት ማሳደግ ይቻላል",
+        "የእግረኛ ማለፊያ ብቻ ነው"
+      ],
+      "optionsEn": [
+        "Overtaking and crossing over lines is strictly prohibited for traffic in both directions",
+        "Parking is permitted anywhere",
+        "Speed limit increases to 100 km/h",
+        "Designated pedestrian walkway"
+      ],
+      "correctAnswerIndex": 0,
+      "explanationAm": "ያልተቆራረጠ ድርብ መስመርን አቋርጦ መቅደም ወይም ወደ ሌላ አቅጣጫ መታጠፍ በሕግ በጥብቅ የተከለከለ እና ለከፍተኛ አደጋ የሚዳርግ ነው።",
+      "explanationEn": "Double solid lines prohibit passing or crossing over for drivers traveling in either direction."
+    },
+    {
+      "id": "sign-003",
+      "category": "signs",
+      "signType": "warning",
+      "questionAm": "በክብ ቀይ ድምበር ውስጥ \"50\" የሚል ቁጥር የተጻፈበት ምልክት ትርጉሙ ምንድነው?",
+      "questionEn": "A circular sign with a red border containing the number \"50\" means:",
+      "optionsAm": [
+        "ዝቅተኛው የፍጥነት ወሰን 50 ኪ.ሜ/ሰዓት ነው",
+        "ከፍተኛው የተፈቀደ የፍጥነት ወሰን 50 ኪ.ሜ/ሰዓት ነው (Maximum Speed Limit 50 km/h)",
+        "የመኪናው ክብደት 50 ቶን መሆን አለበት",
+        "ከፊት ለፊት 50 ሜትር ቀሪ መንገድ አለ"
+      ],
+      "optionsEn": [
+        "Minimum required speed is 50 km/h",
+        "Maximum allowable speed limit is 50 km/h",
+        "Gross weight limit is 50 tonnes",
+        "Distance to next landmark is 50 meters"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "በቀይ ክብ ውስጥ የተጻፉ ቁጥሮች ከፍተኛውን የተፈቀደ የፍጥነት ወሰን (Maximum Speed Limit) የሚያዙ የቁጥጥር ምልክቶች ናቸው።",
+      "explanationEn": "Red border circular signs indicate mandatory maximum legal speed limits."
+    },
+    {
+      "id": "sign-004",
+      "category": "signs",
+      "signType": "regulatory",
+      "questionAm": "ሰማያዊ ዳራ ያለው እና ቀይ ክሮስ (X) ያለበት የክብ ምልክት ምንን ይከለክላል?",
+      "questionEn": "A blue circular sign with a red outer rim and a red diagonal \"X\" cross indicates:",
+      "optionsAm": [
+        "መቆምም ሆነ መኪና ማቆም በጥብቅ የተከለከለ ነው (No Stopping & No Parking)",
+        "ቀስ ብሎ ማለፍ ይቻላል",
+        "የጭነት መኪናዎች ብቻ ይቆማሉ",
+        "የታክሲ ማቆሚያ ነው"
+      ],
+      "optionsEn": [
+        "No Stopping and No Parking at any time",
+        "Slow speed zone",
+        "Heavy trucks loading zone only",
+        "Taxi stand"
+      ],
+      "correctAnswerIndex": 0,
+      "explanationAm": "ቀይ X ያለበት ሰማያዊ ምልክት ተሽከርካሪን ለጥቂት ሰከንድ እንኳ ማቆም (Clearway / Clear zone) በጥብቅ የተከለከለ መሆኑን ያሳያል።",
+      "explanationEn": "Red X on blue background represents absolute prohibition of stopping or standing."
+    },
+    {
+      "id": "sign-005",
+      "category": "signs",
+      "signType": "warning",
+      "questionAm": "ቢጫ ወይም ቢጫ-ብርቱካናማ ዳራ ያለው የሶስት ማዕዘን ምልክት የሚያመለክተው ምንድነው?",
+      "questionEn": "Triangular traffic signs with yellow/amber background background represent:",
+      "optionsAm": [
+        "የመረጃ እና የቱሪዝም ምልክቶች",
+        "ከፊት ለፊት የሚጠብቅ አደጋ ወይም ልዩ ሁኔታን የሚያስጠነቅቁ ምልክቶች (Warning Signs)",
+        "የፍጥነት ወሰን ማብቂያ",
+        "የፓርኪንግ ቦታዎች"
+      ],
+      "optionsEn": [
+        "Informational tourist directions",
+        "Warning signs alerting drivers to upcoming road hazards or changes in conditions",
+        "End of speed restrictions",
+        "Parking areas"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "ሶስት ማዕዘን የማስጠንቀቂያ ምልክቶች አሽከርካሪው ፍጥነቱን ቀንሶ በጥንቃቄ እንዲያልፍ አስቀድመው ያሳውቃሉ።",
+      "explanationEn": "Triangular warning signs warn road users of hazards ahead requiring reduced speed."
+    },
+    {
+      "id": "safe-001",
+      "category": "safety",
+      "questionAm": "በአደባባይ (Roundabout) መግቢያ ላይ ቅድሚያ የማለፍ መብት ያለው ማነው?",
+      "questionEn": "Who has the legal right-of-way at a roadway roundabout intersection?",
+      "optionsAm": [
+        "ወደ አደባባዩ ለመግባት እየመጣ ያለ ተሽከርካሪ",
+        "በአደባባዩ ውስጥ (ከግራ በኩል) እየተንቀሳቀሰ ያለ ተሽከርካሪ",
+        "ትልቅ የጭነት መኪና ብቻ",
+        "በከፍተኛ ፍጥነት የመጣ መኪና"
+      ],
+      "optionsEn": [
+        "Vehicles approaching to enter the roundabout",
+        "Vehicles already circulating inside the roundabout (coming from the left)",
+        "Heavy freight trucks only",
+        "The vehicle traveling at highest speed"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "በኢትዮጵያ የትራፊክ ሕግ መሠረት በአደባባይ ውስጥ እየተንቀሳቀሰ ላለ ተሽከርካሪ (ከግራ ለሚመጣ) ቅድሚያ መስጠት ግዴታ ነው።",
+      "explanationEn": "Traffic inside the roundabout circulating from the left always has priority over entering vehicles."
+    },
+    {
+      "id": "safe-002",
+      "category": "safety",
+      "questionAm": "በዝናብ ወቅት በአስፋልት ላይ የሚፈጠር የውሃ ንብርብር ጎማዎች ከመንገዱ ጋር ያላቸውን ንክኪ የሚያጣበት ሁኔታ (Hydroplaning) ሲከሰት የመጀመሪያው እርምጃ ምንድነው?",
+      "questionEn": "When hydroplaning occurs on wet pavement and tires lose traction, what is the best immediate action?",
+      "optionsAm": [
+        "ፍሬን በኃይል መርገጥ",
+        "እግርን ከነዳጅ ፔዳል (Accelerator) በሰላም ማንሳት እና መሪውን ቀጥ አድርጎ መያዝ",
+        "መሪውን በፍጥነት ወደ ግራና ቀኝ ማዞር",
+        "የእጅ ፍሬን መሳብ"
+      ],
+      "optionsEn": [
+        "Slam hard on the brake pedal",
+        "Gently ease foot off the accelerator pedal and hold steering wheel straight",
+        "Turn steering wheel rapidly back and forth",
+        "Pull emergency handbrake"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "በሃይድሮፕላኒንግ ጊዜ ፍሬን በኃይል መጫን መኪናውን እንዲንሸራተት ያደርጋል፤ እግርን ከነዳጅ ላይ በማንሳት ፍጥነት በራሱ እንዲቀንስ ማድረግ ያስፈልጋል።",
+      "explanationEn": "Easing off the accelerator slows momentum naturally without locking tires or causing spinouts."
+    },
+    {
+      "id": "safe-003",
+      "category": "safety",
+      "questionAm": "በኢትዮጵያ የትራፊክ ደንብ መሠረት በከተማ ውስጥ ለቀለል ያሉ አውቶሞቢሎች የተፈቀደው ከፍተኛ የፍጥነት ወሰን ስንት ነው (ልዩ ምልክት በሌለበት)?",
+      "questionEn": "According to standard Ethiopian traffic regulations, what is the default urban speed limit for automobiles unless posted otherwise?",
+      "optionsAm": [
+        "30 ኪ.ሜ/ሰዓት",
+        "50 ኪ.ሜ/ሰዓት",
+        "80 ኪ.ሜ/ሰዓት",
+        "100 ኪ.ሜ/ሰዓት"
+      ],
+      "optionsEn": [
+        "30 km/h",
+        "50 km/h",
+        "80 km/h",
+        "100 km/h"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "በከተማ ክልል ውስጥ አጠቃላይ የተፈቀደው ከፍተኛ ፍጥነት 50 ኪ.ሜ/ሰዓት ሲሆን በትምህርት ቤት እና ሆስፒታል አቅራቢያ ወደ 30 ኪ.ሜ/ሰዓት ይወርዳል።",
+      "explanationEn": "The default urban speed limit in Ethiopia is 50 km/h unless posted lower in school/hospital zones."
+    },
+    {
+      "id": "safe-004",
+      "category": "safety",
+      "questionAm": "ከፊት ለፊትዎ የሚሄድን ተሽከርካሪ ለመቅደም (Overtaking) ፍጹም የተከለከለው ቦታ የትኛው ነው?",
+      "questionEn": "Where is overtaking (passing) another moving vehicle strictly illegal?",
+      "optionsAm": [
+        "በቀጥታ ሰፊ አስፋልት መንገድ ላይ",
+        "በሙቅ ውቅያኖስ አቅራቢያ",
+        "በተጋረደ የታጠፈ መንገድ (Blind Curve)፣ ኮረብታ ጫፍ እና በእግረኛ ማለፊያ ላይ",
+        "በቀን ክፍለ ጊዜ"
+      ],
+      "optionsEn": [
+        "On straight clear multi-lane highways",
+        "Near open coastal roads",
+        "On blind curves, crests of hills, intersections, and pedestrian crossings",
+        "During daylight hours"
+      ],
+      "correctAnswerIndex": 2,
+      "explanationAm": "የፊት እይታ በተጋረደበት የታጠፈ መንገድ (Blind Curve) እና ኮረብታ ጫፍ ላይ መቅደም ከፊት ከሚመጣ ተሽከርካሪ ጋር ለከባድ የፊት ለፊት አደጋ ይዳርጋል።",
+      "explanationEn": "Overtaking without clear line-of-sight on curves or hill crests risks fatal head-on collisions."
+    },
+    {
+      "id": "safe-005",
+      "category": "safety",
+      "questionAm": "የፊት የደህንነት መቀነት (Seatbelt) ማሰር የሚያስፈልገው መቼ ነው?",
+      "questionEn": "When is wearing a safety seatbelt legally required for drivers and passengers?",
+      "optionsAm": [
+        "ከከተማ ውጪ ሲኬድ ብቻ",
+        "በየጊዜው ተሽከርካሪው ለጉዞ ሲንቀሳቀስ በሙሉ (በከተማም ሆነ ከከተማ ውጪ)",
+        "በሌሊት ብቻ",
+        "የትራፊክ ፖሊስ ሲኖር ብቻ"
+      ],
+      "optionsEn": [
+        "Only during long intercity highway trips",
+        "At all times whenever the vehicle is in motion (both urban and highway)",
+        "Only at night",
+        "Only when traffic officers are visible"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "የደህንነት መቀነት ማሰር አደጋ ሲደርስ የDriver እና ከተሳፋሪዎች ህይወት የመታደግ ከፍተኛ አቅም ያለው እና ሁልጊዜ ግዴታ የሆነ ደንብ ነው።",
+      "explanationEn": "Seatbelt use is mandatory at all times for driver and passengers to reduce impact fatality risks."
+    },
+    {
+      "id": "safe-006",
+      "category": "safety",
+      "questionAm": "በመንዳት ላይ እያሉ ስልክ የመጠቀም ወይም መልእክት የመጻፍ አደጋ ምንድነው?",
+      "questionEn": "What is the danger of using a mobile phone or texting while driving?",
+      "optionsAm": [
+        "የስልኩ ባትሪ በፍጥነት ያልቃል",
+        "የአሽከርካሪው ትኩረት ይበተናል (Distracted Driving) እና ምላሽ የመስጠት ጊዜ (Reaction Time) በከፍተኛ ሁኔታ ይዘገያል",
+        "የመኪናው የነዳጅ ፍጆታ ይጨምራል",
+        "የስልኩ ሲግናል ይቋረጣል"
+      ],
+      "optionsEn": [
+        "Phone battery drains faster",
+        "Causes driver distraction and significantly degrades cognitive reaction times to hazards",
+        "Increases fuel consumption",
+        "Cellular signal cuts off"
+      ],
+      "correctAnswerIndex": 1,
+      "explanationAm": "በመንዳት ወቅት ስልክ መጠቀም የአሽከርካሪውን ትኩረት ከመንገድ ላይ በመንጠቅ አደጋዎችን የመከላከል ምላሽ ጊዜን ይጎዳል።",
+      "explanationEn": "Distracted driving dramatically reduces environmental awareness and braking reaction time."
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-001",
+      "fullName": "Abebe Bikila",
+      "phoneNumber": "0911234567",
+      "paymentMethod": "CBE",
+      "transactionRef": "FT260810101",
+      "amount": 199,
+      "currency": "ETB",
+      "status": "VERIFIED",
+      "submissionDate": "2026-08-16T07:27:08.911Z",
+      "verifiedDate": "2026-08-16T08:27:08.911Z",
+      "notes": "Automatic CBE Mobile Banking receipt verified"
+    },
+    {
+      "id": "pay-002",
+      "fullName": "Kebede Chala",
+      "phoneNumber": "0922334455",
+      "paymentMethod": "TeleBirr",
+      "transactionRef": "TB992018821",
+      "amount": 199,
+      "currency": "ETB",
+      "status": "PENDING",
+      "submissionDate": "2026-08-16T12:27:08.911Z",
+      "notes": "TeleBirr app transfer pending admin check"
+    }
+  ],
+  "siteSettings": {
+    "siteName": "DriveEthio",
+    "siteNameHighlight": "2026",
+    "logoUrl": "",
+    "taglineAm": "የመንጃ ፈቃድ መማሪያና መፈተኛ",
+    "taglineEn": "Driving Licensing Portal",
+    "heroTitleAm": "የመንጃ ፈቃድ የብቃት ፈተናዎን በልበ ሙሉነት ይለፉ!",
+    "heroTitleEn": "Pass Your Ethiopian Driving License Exam With Confidence!",
+    "heroSubtitleAm": "የኢትዮጵያ መንገድና ትራንስፖርት ባለስልጣን ሕግጋትን፣ የትራፊክ ምልክቶችን እና የተሽከርካሪ መካኒክስን በኦንላይን ይማሩ ይህንን ፈተና በማለፍ ትክክልኛውን ፈተና ማለፍዎን 98% ያረጋግጡ ።",
+    "heroSubtitleEn": "Master Ethiopian road transport regulations, traffic signs, and mechanical theory with our updated 2026 testing engine.",
+    "announcementAm": "🎉 እንኳን ደህና መጡ! አዲሱን የ2026 የመንጃ ፈቃድ ጥያቄዎች በነጻ ይለማመዱ።",
+    "announcementEn": "🎉 Welcome! Practice with our updated 2026 driving license question bank.",
+    "officeAddressAm": "ደሴ፣ ኢትዮጵያ",
+    "officeAddressEn": "Dessie, Ethiopia",
+    "phoneNumbers": "0967474727 / +251 967 47 47 27",
+    "supportEmail": "yohanneskidus777@gmail.com",
+    "telegramHandle": "@DriveEthioSupport",
+    "footerTextAm": "የኢትዮጵያ የመንጃ ፈቃድ የብቃት መፈተኛ የዲጂታል ትምህርት ፖርታል:: በደሴ፣ ኢትዮጵያ የተዘጋጀ::",
+    "footerTextEn": "Ethiopian Driving License Preparation & Testing Portal. Developed in Dessie, Ethiopia."
+  }
+}
