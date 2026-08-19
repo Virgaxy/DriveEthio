@@ -453,10 +453,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             )}
           </div>
 
-          {/* Server Ping Badge & Secret Admin Trigger */}
+          {/* Server Ping Badge */}
           <div 
-            onClick={onOpenAdmin}
-            className={`cursor-pointer flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-[10px] font-mono font-bold uppercase tracking-widest transition-all hover:opacity-80 ${
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-[10px] font-mono font-bold uppercase tracking-widest ${
               isDarkMode 
                 ? 'bg-slate-900 border-slate-800 text-slate-400' 
                 : 'bg-[#f5eeeb] border-[#78350f]/20 text-[#78350f]'

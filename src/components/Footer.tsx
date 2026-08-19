@@ -1,5 +1,5 @@
 import React from 'react';
-import { Car, Shield, Gauge, BookOpen, UserCheck, Activity } from 'lucide-react';
+import { Car, Shield, Gauge, BookOpen, UserCheck, Activity, Sparkles } from 'lucide-react';
 import { Language, SiteSettings } from '../types';
 
 interface FooterProps {
@@ -146,10 +146,27 @@ export const Footer: React.FC<FooterProps> = ({
 
       </div>
 
-      <div className={`max-w-7xl mx-auto pt-6 border-t text-center text-[11px] ${
+      <div className={`max-w-7xl mx-auto pt-6 border-t flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] ${
         isDarkMode ? 'border-slate-900 text-slate-500' : 'border-[#78350f]/15 text-[#78350f]/70'
       }`}>
         <p>© 2026 DriveEthio Learning & Exam Portal. All Rights Reserved.</p>
+        
+        {/* Mystical Portal Trigger (Hidden in plain sight for owner) */}
+        <button
+          onClick={onOpenAdmin}
+          className={`group flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-mono transition-all duration-300 ${
+            isDarkMode
+              ? 'text-slate-700 hover:text-emerald-400 hover:bg-emerald-950/40'
+              : 'text-amber-900/40 hover:text-[#78350f] hover:bg-amber-100/60'
+          }`}
+          title="✦"
+          aria-label="Mystical portal"
+        >
+          <Sparkles className="w-3 h-3 transition-transform duration-500 group-hover:rotate-45 group-hover:scale-125" />
+          <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[9px] font-mono tracking-widest uppercase">
+            ✦
+          </span>
+        </button>
       </div>
     </footer>
   );

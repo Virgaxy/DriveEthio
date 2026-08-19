@@ -11,8 +11,8 @@ interface AdminDashboardProps {
 }
 
 export const AdminDashboard: React.FC<AdminDashboardProps> = ({ language, onClose, siteSettings, onSettingsUpdated }) => {
-  // Password Lock State
-  const [isAuthenticated, setIsAuthenticated] = useState<boolean>(false);
+  // Direct owner access enabled by default (no password required)
+  const [isAuthenticated, setIsAuthenticated] = useState<boolean>(true);
   const [passwordInput, setPasswordInput] = useState<string>('');
   const [showPassword, setShowPassword] = useState<boolean>(false);
   const [passwordError, setPasswordError] = useState<string | null>(null);
@@ -289,81 +289,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ language, onClos
   return (
     <div className="fixed inset-0 z-50 bg-black/95 backdrop-blur-xl flex items-center justify-center p-3 sm:p-6 overflow-y-auto font-sans">
       
-      {/* LOCKED PASSWORD SCREEN */}
-      {!isAuthenticated ? (
-        <div className="bg-[#111111] border border-white/10 rounded-3xl w-full max-w-md p-8 text-white shadow-2xl space-y-6 relative overflow-hidden my-auto">
-          <div className="absolute top-0 right-0 w-32 h-32 bg-[#DC2626]/20 rounded-full blur-3xl pointer-events-none" />
-          
-          <div className="flex items-center justify-between border-b border-white/10 pb-4">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-2xl bg-[#DC2626] flex items-center justify-center text-white font-black text-xl shadow-lg shadow-red-900/50">
-                <Lock className="w-5 h-5" />
-              </div>
-              <div>
-                <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#DC2626]">SECURITY ACCESS</span>
-                <h3 className="text-xl font-black text-white">DriveEthio Admin Portal</h3>
-              </div>
-            </div>
-
-            <button onClick={onClose} className="text-gray-400 hover:text-white p-2">✕</button>
-          </div>
-
-          <form onSubmit={handlePasswordSubmit} className="space-y-4">
-            <div className="space-y-2">
-              <label className="text-xs font-mono font-bold uppercase tracking-wider text-gray-300">
-                {language === 'am' ? 'የአድሚን ይለፍ ቃል ያስገቡ (Admin Password)' : 'Enter Admin Password'}
-              </label>
-
-              <div className="relative">
-                <input
-                  type={showPassword ? 'text' : 'password'}
-                  required
-                  value={passwordInput}
-                  onChange={(e) => setPasswordInput(e.target.value)}
-                  placeholder="admin123"
-                  className="w-full bg-black border border-white/10 rounded-2xl p-4 pr-12 text-sm font-mono text-white focus:outline-none focus:border-[#DC2626] transition-all"
-                />
-                <button
-                  type="button"
-                  onClick={() => setShowPassword(!showPassword)}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
-                >
-                  {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
-                </button>
-              </div>
-
-              {passwordError && (
-                <p className="text-xs font-bold text-red-400 bg-red-950/60 p-3 rounded-xl border border-red-800/50">
-                  {passwordError}
-                </p>
-              )}
-            </div>
-
-            <button
-              type="submit"
-              disabled={isVerifyingPassword}
-              className="w-full py-4 rounded-full bg-[#DC2626] hover:bg-red-700 text-white font-black uppercase text-xs tracking-widest transition-all shadow-xl shadow-red-950/50 flex items-center justify-center gap-2"
-            >
-              {isVerifyingPassword ? (
-                <span>በማረጋገጥ ላይ...</span>
-              ) : (
-                <>
-                  <ShieldCheck className="w-4 h-4" />
-                  <span>{language === 'am' ? 'ፖርታሉን ክፈት (Unlock Portal)' : 'Unlock Admin Portal'}</span>
-                </>
-              )}
-            </button>
-          </form>
-
-          <div className="pt-2 text-center text-[11px] text-gray-500 font-mono">
-            <span>Default Password: </span>
-            <span className="text-[#DC2626] font-bold">admin123</span>
-          </div>
-        </div>
-      ) : (
-
-        /* UNLOCKED BENTO DASHBOARD */
-        <div className="bg-[#111111] border border-white/10 rounded-3xl w-full max-w-6xl text-white shadow-2xl overflow-hidden my-auto max-h-[95vh] flex flex-col">
+      {/* UNLOCKED BENTO DASHBOARD */}
+      <div className="bg-[#111111] border border-white/10 rounded-3xl w-full max-w-6xl text-white shadow-2xl overflow-hidden my-auto max-h-[95vh] flex flex-col">
           
           {/* Admin Header */}
           <div className="p-4 sm:p-6 bg-black border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
@@ -1381,7 +1308,6 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ language, onClos
           )}
 
         </div>
-      )}
 
     </div>
   );
