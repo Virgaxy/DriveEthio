@@ -1,5 +1,6 @@
 import { Workbox } from 'workbox-window';
 import { QUESTIONS_BANK } from '../data/questionsData';
+import { ExamCategory } from '../types';
 
 export interface OfflineStatus {
   isOnline: boolean;
@@ -88,7 +89,7 @@ export async function precacheAllStudyMaterials(): Promise<{ success: boolean; c
 
     // 2. Fetch and warm API endpoints if online
     if (navigator.onLine) {
-      const categories = ['final', 'traffic-signs', 'mechanics', 'regulations', 'emergency'];
+      const categories: ExamCategory[] = ['final', 'mechanics', 'signs', 'safety', 'behavior'];
       const fetches = categories.map((cat) =>
         fetch(`/api/questions?category=${cat}&count=50`).catch(() => null)
       );

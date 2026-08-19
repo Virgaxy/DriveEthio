@@ -60,7 +60,7 @@ export async function submitPaymentTransaction(payload: {
       paymentMethod: payload.paymentMethod,
       transactionRef: payload.transactionRef,
       screenshotUrl: payload.screenshotUrl,
-      amount: payload.amount || 250,
+      amount: payload.amount || 199,
       currency: 'ETB',
       status: 'PENDING',
       submissionDate: new Date().toISOString(),
